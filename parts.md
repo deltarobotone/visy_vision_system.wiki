@@ -22,7 +22,9 @@
 | 1x  |IO Board |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(24).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(24).PNG)|[Link]()|PCB-Service|
 | 1x  |IO Board |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(25).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(25).PNG)|[Link]()|PCB-Service|
 | 1x  |IO Board |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(26).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(26).PNG)|[Link]()|PCB-Service|
-| 1x  |IO Board |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(27).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(27).PNG)|[Link]()|PCB-Service|
+| 1x  | Power-Supply ||[Link]()|PCB-Service|
+| 1x  | Power-Plug ||[Link]()|PCB-Service|
+| 4x  | Nuts ||[Link]()|PCB-Service|
 
 ## visy holder for conveyor system
 
