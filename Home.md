@@ -1,5 +1,5 @@
 # How to build your visy?
-The visy vision system is designed as a kit. You have to do some assembly steps on your own. Let's start this practical, educational and interesting experience. 
+The visy vision system is designed as a kit. You have to do some assembly steps on your own.  The following pages guide you to all assembly steps including pictures and information. Check your tools and parts first and if it's all there take some time (about 4 hours) to build the system. Let's start this practical, educational and interesting experience.
 
 # Steps
 
