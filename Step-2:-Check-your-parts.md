@@ -1,4 +1,4 @@
-## visy 3d-printing parts
+## 3D-printing parts
 
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
@@ -7,7 +7,7 @@
 | 1x  | Base |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(10).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(10).PNG)|[Link]()|PCB-Service|
 
 
-## visy electronic parts
+## Electronic parts
 
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@
 | 1x  | Power-Plug ||[Link]()|PCB-Service|
 | 4x  | Nuts ||[Link]()|PCB-Service|
 
-## visy holder for conveyor system
+## Holder for conveyor system
 
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
