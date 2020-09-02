@@ -34,4 +34,4 @@
 | 3x  | Link ||[Link]()|PCB-Service|
 | 1x  | Adapter M8/M6 ||[Link]()|PCB-Service|
 
-## [Next -> Step 3: Circuit board assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-3:-Circuit-board-assembly)
+## [Next -> Step 4: Groundwork](https://github.com/deltarobotone/visy_vision_system/wiki/Step-4:-Groundwork)
