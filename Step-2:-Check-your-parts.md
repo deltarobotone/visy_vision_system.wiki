@@ -34,4 +34,4 @@
 | 3x  | Link ||[Link]()|PCB-Service|
 | 1x  | Adapter M8/M6 ||[Link]()|PCB-Service|
 
-## [Next -> Step 4: Groundwork](https://github.com/deltarobotone/visy_vision_system/wiki/Step-4:-Groundwork)
+## [Next -> Step 3: Groundwork](https://github.com/deltarobotone/visy_vision_system/wiki/Step-3:-Groundwork)
