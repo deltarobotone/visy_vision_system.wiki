@@ -33,3 +33,5 @@
 | 2x  | Side ||[Link]()|PCB-Service|
 | 3x  | Link ||[Link]()|PCB-Service|
 | 1x  | Adapter M8/M6 ||[Link]()|PCB-Service|
+
+## [Next -> Step 3: Circuit board assembly](https://github.com/deltarobotone/how_to_build_your_robot/wiki/Step-3:-Circuit-board-assembly)
