@@ -1,5 +1,5 @@
 # How to build your visy?
-The visy vision system is designed as a kit. You have to do some assembly steps on your own. 
+The visy vision system is designed as a kit. You have to do some assembly steps on your own. Let's start this practical, educational and interesting experience. 
 
 # Steps
 
