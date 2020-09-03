@@ -93,3 +93,5 @@ io board data Out -> status bar data in
 status bar data out -> light ring data in
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(29).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(29).PNG)
+
+## [Next -> Step 5: Install electronics](https://github.com/deltarobotone/visy_vision_system/wiki/Step-5:-install-electronics)
