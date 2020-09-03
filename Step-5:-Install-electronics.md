@@ -22,4 +22,4 @@
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(42).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(42).PNG)
 
-## [Next -> Step 5: System assembly](https://github.com/deltarobotone/visy_vision_system/wiki/Step-5:-System-assembly)
+## [Next -> Step 6: System assembly](https://github.com/deltarobotone/visy_vision_system/wiki/Step-6:-System-assembly)
