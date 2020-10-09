@@ -24,7 +24,7 @@
 | 1x  |IO Board |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(26).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(26).PNG)|[Link]()|PCB-Service|
 | 1x  | Power-Supply ||[Link]()|PCB-Service|
 | 1x  | Power-Plug ||[Link]()|PCB-Service|
-| 4x  | Nuts ||[Link]()|PCB-Service|
+| 4x  | Nuts |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(28).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_parts/visy_parts%20(28).PNG)|[Link]()|PCB-Service|
 
 ## Holder for conveyor system
 
@@ -32,6 +32,6 @@
 | --- | --- | --- | --- | --- |
 | 2x  | Side ||[Link]()|PCB-Service|
 | 3x  | Link ||[Link]()|PCB-Service|
-| 1x  | Adapter M8/M6 ||[Link]()|PCB-Service|
+| 1x  | Adapter M8/M6 |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(1).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(1).PNG)|[Link]()|PCB-Service|
 
 ## [Next -> Step 3: Groundwork](https://github.com/deltarobotone/visy_vision_system/wiki/Step-3:-Groundwork)
