@@ -30,8 +30,8 @@
 
 | Number | Part | Image | Source | Provider |
 | --- | --- | --- | --- | --- |
-| 2x  | Side |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(8).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(8).PNG)|[Link]()|PCB-Service|
-| 3x  | Link |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(7).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(7).PNG)|[Link]()|PCB-Service|
+| 2x  | Side |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(8).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(8).PNG)|[DXF,STL,SVG,PDF](https://github.com/deltarobotone/visy_vision_system/tree/master/holder)|Lasercutservice or own lasercutter/3D-Printer|
+| 3x  | Link |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(7).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(7).PNG)|[DXF,STL,SVG,PDF](https://github.com/deltarobotone/visy_vision_system/tree/master/holder)|Lasercutservice or own lasercutter/3D-Printer|
 | 1x  | Adapter M8/M6 |[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(1).PNG" width="100">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(1).PNG)|[Link]()|PCB-Service|
 
 ## [Next -> Step 3: Groundwork](https://github.com/deltarobotone/visy_vision_system/wiki/Step-3:-Groundwork)
