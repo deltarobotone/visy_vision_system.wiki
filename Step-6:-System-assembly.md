@@ -40,7 +40,7 @@ Place the dual fan heat sink like in the picture below. Place it lightly and tak
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(54).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(54).PNG)
 
-After checking fix the heat sink with mor pressure.
+After checking fix the heat sink with more pressure.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(50).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(50).PNG)
 
@@ -61,6 +61,8 @@ Press it into the correct position.
 Mount the middle case. Be careful and check the cables. It has to fit correctly. Otherwise check the cables or push the dual heat sink a little bit.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(54).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(54).PNG)
+
+The fixed middle case should look like in the picture below.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(55).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(55).PNG)
 
