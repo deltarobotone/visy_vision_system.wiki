@@ -3,9 +3,9 @@ The visy vision system is designed as a kit. You have to do some assembly steps 
 
 # Steps
 
-****[Step 1 - Check your tools](Step-1:Check-your-tools)****
+****[Step 1 - Check your tools](Step-1-:-Check-your-tools)****
 
-****[Step 2 - ]()****
+****[Step 2 - ](https://github.com/deltarobotone/visy_vision_system/wiki/Step-2:-Check-your-parts)****
 
 ****[Step 3 - ]()****
 
