@@ -35,6 +35,7 @@ Prepare the cables that they are sorted and all on the ground of the case.
 ## Step 5.2: Mount the camera
 
 Take the camera and mount the cable in the right way.
+
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(39).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(39).PNG)
 
 Don't forget to remove the protection of the camera.
