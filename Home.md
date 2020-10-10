@@ -3,7 +3,7 @@ The visy vision system is designed as a kit. You have to do some assembly steps 
 
 # Steps
 
-****[Step 1 - ]()****
+****[Step 1 - Check your tools](Step 1-Check-your-tools)****
 
 ****[Step 2 - ]()****
 
