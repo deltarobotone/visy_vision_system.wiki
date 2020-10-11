@@ -28,9 +28,11 @@ Use a tall screwdriver to do this assembly step. The following pictures shows yo
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(15).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(15).PNG)
 
-Plug the holder in the according openings. Take the M5x20mm screw and the washer to fix it. Please be careful. Don't use much power.
+Plug the holder in the according openings.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(17).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(17).PNG)
+
+ Take the M5x20mm screw and the washer to fix it. Please be careful. Don't use much power.
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(18).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(18).PNG)
 
@@ -38,10 +40,10 @@ Plug the holder in the according openings. Take the M5x20mm screw and the washer
 
 Take visy and the four M3x10mm screws and four washers for this step. Mount the system like in the following pictures.
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(19).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(19).PNG)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(19).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(19).PNG)
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(20).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(20).PNG)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(20).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(20).PNG)
 
-[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(21).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(21).PNG)
+[<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(21).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_holder/visy_holder%20(21).PNG)
 
 ## [Next -> Step 8: Usage](https://github.com/deltarobotone/visy_vision_system/wiki/Step-8:-usage)
