@@ -1,4 +1,8 @@
-## Step 3.1: Install image
+## Step 3.1: Download visy system image
+
+Download the [***>>>visy system image<<<***](https://1drv.ms/u/s!Ak6d5NrNShMWbGWBAE_wLZKFaYs?e=Y8fECA). Unzip the package and follow the next steps to install it on your sd card.
+
+## Step 3.2: Install visy system image
 
 Download a tool to transfer the visy system image for the raspberry to your microSD card. We recommend Raspberry Pi Imager. Download Raspberry Pi Imager [here](https://www.raspberrypi.org/downloads/).
 
@@ -22,12 +26,12 @@ Don't forget to place the microSD card with the visy system image at the slot on
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(64).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(64).PNG)
 
-## Step 3.2: Remove production leftover
+## Step 3.3: Remove production leftover
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(2).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(2).PNG)
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(3).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(3).PNG)
 
-## Step 3.3: Create light diffusor
+## Step 3.4: Create light diffusor
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(4).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(4).PNG)
 
 [<img src="https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(5).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/visy_assembly/visy_assembly%20(5).PNG)
