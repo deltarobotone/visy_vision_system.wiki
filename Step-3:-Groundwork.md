@@ -1,6 +1,6 @@
 ## Step 3.1: Download visy system image
 
-Download the [***>>>visy system image<<<***](https://1drv.ms/u/s!Ak6d5NrNShMWbGWBAE_wLZKFaYs?e=Y8fECA). Unzip the package and follow the next steps to install it on your sd card.
+Download the visy system image from [here](https://1drv.ms/u/s!Ak6d5NrNShMWbGWBAE_wLZKFaYs?e=Y8fECA). Unzip the package and follow the next steps to install it on your sd card.
 
 ## Step 3.2: Install visy system image
 
